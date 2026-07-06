@@ -1,0 +1,11 @@
+{
+  "resources/css/site.css": {
+    "file": "css/site.css",
+    "src": "resources/css/site.css",
+    "isEntry": true,
+    "name": "site",
+    "names": [
+      "site.css"
+    ]
+  }
+}
